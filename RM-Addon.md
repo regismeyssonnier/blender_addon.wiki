@@ -10,7 +10,7 @@ This a screenshot.
 
 Follow a tutorial on Youtube , if you don't knwow how to install an addon.
 
-#2 . Add Point Operator functionality
+# 2 . Add Point Operator functionality
 
 This is the code of the Add Point button : 
 
@@ -31,3 +31,7 @@ This is the code of the Add Point button :
 
             return{'FINISHED'}
 ```
+
+This code add a plane in edit mode, select all his vertex, and collapse it in one point. It's a very good shortcut.
+
+
